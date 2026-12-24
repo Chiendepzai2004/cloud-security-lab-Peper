@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 1 – An toàn điện toán đám mây | Nhóm Peper</title>
+  <meta name="description" content="Website tĩnh Lab 1 môn An toàn điện toán đám mây của nhóm Peper: Nguyễn Thành Chiến, MSSV 23204001, triển khai trên Cloudflare Pages.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b3d66'/%3E%3Cpath d='M9 21h14a4 4 0 0 0 0-8 7 7 0 0 0-13-1 5 5 0 0 0-1 9z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="course">Học phần An toàn điện toán đám mây</p>
+      <h1>Lab 1: Triển khai website tĩnh lên Cloudflare Pages</h1>
+      <p>Nhóm Peper: Nguyễn Thành Chiến – MSSV 23204001</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>1. Thành viên nhóm Peper</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">STT</th>
+              <th scope="col">Họ và tên</th>
+              <th scope="col">MSSV</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Thêm thành viên: sao chép khối <tr>...</tr> bên dưới rồi sửa nội dung -->
+            <tr>
+              <td>1</td>
+              <td>Nguyễn Thành Chiến</td>
+              <td>23204001</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Mô hình dịch vụ đám mây</h2>
+      <dl>
+        <dt>IaaS – Hạ tầng</dt>
+        <dd>Thuê máy chủ ảo, mạng và lưu trữ. Ví dụ: AWS EC2, Azure VM.</dd>
+        <dt>PaaS – Nền tảng</dt>
+        <dd>Chỉ quản lý mã nguồn, nhà cung cấp vận hành máy chủ. Bài lab dùng Cloudflare Pages.</dd>
+        <dt>SaaS – Phần mềm</dt>
+        <dd>Dùng ngay ứng dụng qua Internet. Bài lab dùng GitHub để lưu mã nguồn.</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>3. Quy trình triển khai</h2>
+      <ol>
+        <li>Lưu mã nguồn <code>index.html</code> và <code>style.css</code> lên GitHub.</li>
+        <li>Kết nối repository với Cloudflare Pages.</li>
+        <li>Mỗi lần commit lên nhánh <code>main</code>, Cloudflare tự động triển khai bản mới.</li>
+        <li>CDN phân phối website qua HTTPS từ trung tâm dữ liệu gần người dùng.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>4. Nội dung kiểm tra bảo mật</h2>
+      <ul>
+        <li>Chứng chỉ HTTPS và dấu vết CDN (<code>server</code>, <code>cf-ray</code>).</li>
+        <li>HTTP Security Headers trên SecurityHeaders.com.</li>
+        <li>Hiệu năng và khả năng truy cập trên PageSpeed Insights.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>Nhóm Peper – Nguyễn Thành Chiến – 23204001 – Lab 1</p>
+  </footer>
+</body>
+</html>
